@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>Anish Devasthali</h1>
+  <h1>Anish Sarvesh Devasthali</h1>
   <p>
-    <strong>Ceramic Engineering Undergrad @ IIT (BHU) · Systems, Distributed Backends & Applied AI</strong>
+    <strong>Engineering Undergrad @ IIT (BHU) · Systems, Distributed Backends & Applied AI</strong>
   </p>
   <p>
     <a href="https://github.com/aristo-dev7"><img src="https://img.shields.io/badge/GitHub-aristo--dev7-181717?style=flat-square&logo=github" alt="GitHub" /></a>
@@ -116,9 +116,3 @@ Studying ceramics at **IIT (BHU), Varanasi**, obsessing over low-latency systems
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
----
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=aristo-dev7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Anish's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aristo-dev7&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
