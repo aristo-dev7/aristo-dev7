@@ -14,11 +14,11 @@
 
 ### About Me
 
-Studying ceramics at **IIT (BHU), Varanasi**, obsessing over low-latency systems, distributed backends, and applied AI pipelines. Whether I'm writing lock-free C++ matching engines, architecting local-first Graph-RAG desktop apps, or training U-Net computer vision pipelines for nanoscale microscopy, I enjoy building fast, reliable software from first principles.
+Studying engg. at **IIT (BHU), Varanasi**, obsessing over low-latency systems, distributed backends, and applied AI pipelines. Whether I'm writing lock-free C++ matching engines, architecting local-first Graph-RAG desktop apps, or training U-Net computer vision pipelines for nanoscale microscopy, I enjoy building fast, reliable software from first principles.
 
 - **Currently building:** [**Automated-SEM-NPA**](https://github.com/aristo-dev7/Automated-SEM-NPA) — GPU-accelerated desktop tool (`PySide6`, `TensorFlow`, `CuPy`) for automated nanoparticle segmentation, watershed separation, and TIFF scale-bar calibration on SEM imagery.
 - **Previously:** Software Engineering Intern at **NeuralStream Automations**, building enterprise banking conversational agents and an automated OCR/LLM document verification pipeline (`Node.js`, `Tesseract`, `Sharp`, `Claude`).
-- **Off-screen:** Former captain of the IIT (BHU) lawn tennis team, battle-bot builder, markets nerd, and beatmaker.
+- **Off-screen:** Former vice-captain of the IIT (BHU) lawn tennis team, battle-bot builder, markets nerd, and beatmaker.
 
 ---
 
