@@ -27,7 +27,7 @@ Studying engg. at **IIT (BHU), Varanasi**, obsessing over low-latency systems, d
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/aristo-dev7">High-Frequency Order Matching Engine</a></h3>
+      <h3><a href="https://github.com/aristo-dev7/High-Frequency-OME">High-Frequency Order Matching Engine</a></h3>
       <p>Deterministic, low-latency limit order book designed for microsecond-scale throughput.</p>
       <ul>
         <li><strong>Architecture:</strong> Supports Limit, Market, and Cancel orders with <code>O(1)</code> price-time priority and intrusive doubly-linked lists.</li>
@@ -36,7 +36,7 @@ Studying engg. at **IIT (BHU), Varanasi**, obsessing over low-latency systems, d
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/aristo-dev7">Live Audience Polling & Q&A Engine</a></h3>
+      <h3><a href="https://github.com/aristo-dev7/live-polling-qna-engine">Live Audience Polling & Q&A Engine</a></h3>
       <p>Real-time polling backend engineered for high-concurrency interactive sessions.</p>
       <ul>
         <li><strong>Architecture:</strong> Room-based WebSocket hubs, atomic Redis <code>HINCRBY</code> ingestion, and 100ms coalesced batch broadcasting.</li>
@@ -47,16 +47,7 @@ Studying engg. at **IIT (BHU), Varanasi**, obsessing over low-latency systems, d
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/aristo-dev7">Synapse (Graph-RAG Knowledge Engine)</a></h3>
-      <p>Offline-first desktop knowledge base combining lexical and semantic retrieval with graph topology.</p>
-      <ul>
-        <li><strong>Architecture:</strong> Hybrid BM25 + dense vector search (LanceDB) with Union-Find and PageRank auto-linking.</li>
-        <li><strong>Inference:</strong> Fully local RAG pipeline orchestrated via Ollama (Llama 3).</li>
-        <li><strong>Stack:</strong> <code>Rust</code> <code>Tauri</code> <code>React</code> <code>TypeScript</code> <code>LanceDB</code></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/aristo-dev7">Distributed File Conversion Pipeline</a></h3>
+      <h3><a href="https://github.com/aristo-dev7/file-conversion-pipeline">Distributed File Conversion Pipeline</a></h3>
       <p>Asynchronous, horizontally scalable media transcoding and compression service.</p>
       <ul>
         <li><strong>Architecture:</strong> Event-driven worker queues with direct-to-storage pre-signed URLs to bypass API bottlenecks.</li>
@@ -64,24 +55,13 @@ Studying engg. at **IIT (BHU), Varanasi**, obsessing over low-latency systems, d
         <li><strong>Stack:</strong> <code>Node.js</code> <code>TypeScript</code> <code>Fastify</code> <code>BullMQ</code> <code>Redis</code> <code>Docker</code> <code>S3/MinIO</code></li>
       </ul>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/aristo-dev7">Multimodal SEBI Document RAG Engine</a></h3>
+      <h3><a href="https://github.com/aristo-dev7/Multimodal-RAG-Engine-SEBI">Multimodal SEBI Document RAG Engine</a></h3>
       <p>End-to-end retrieval pipeline for dense financial filings and regulatory disclosures.</p>
       <ul>
         <li><strong>Architecture:</strong> Layout-aware document parsing paired with CLIP multimodal embeddings and Qdrant vector indexing.</li>
         <li><strong>Evaluation:</strong> Automated benchmarking tracking <code>Recall@5</code> and citation precision.</li>
         <li><strong>Stack:</strong> <code>Python</code> <code>LangChain</code> <code>CLIP</code> <code>Qdrant</code> <code>Gemini</code></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/aristo-dev7">LDPC Decoder & BER Simulator</a></h3>
-      <p>Monte Carlo simulation suite evaluating error-correcting codes over noisy channels.</p>
-      <ul>
-        <li><strong>Implementation:</strong> Compares Hard Decision and iterative Min-Sum Algorithm (MSA) LDPC decoding over an AWGN channel.</li>
-        <li><strong>Analysis:</strong> Generates Bit Error Rate (BER) vs. SNR waterfall curves across varying code rates.</li>
-        <li><strong>Stack:</strong> <code>Python</code> <code>NumPy</code> <code>SciPy</code> <code>Matplotlib</code></li>
       </ul>
     </td>
   </tr>
@@ -108,6 +88,14 @@ Studying engg. at **IIT (BHU), Varanasi**, obsessing over low-latency systems, d
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-CC0000?style=for-the-badge)
+![S3%20%2F%20MinIO](https://img.shields.io/badge/S3%20%2F%20MinIO-C72E49?style=for-the-badge)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+
+**Frontend & Desktop**
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=20232A)
+![Zustand](https://img.shields.io/badge/Zustand-State%20Management-443E38?style=for-the-badge)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 **AI, Machine Learning & Data**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -115,4 +103,8 @@ Studying engg. at **IIT (BHU), Varanasi**, obsessing over low-latency systems, d
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
+![CuPy](https://img.shields.io/badge/CuPy-013243?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![CLIP](https://img.shields.io/badge/CLIP-Multimodal%20AI-6A5ACD?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
